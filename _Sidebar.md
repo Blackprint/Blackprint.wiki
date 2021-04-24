@@ -2,7 +2,7 @@
  * [Framework](https://github.com/ScarletsFiction/ScarletsFrame/wiki)
 ---
 **Using on your project:**
- * [Editor](https://github.com/Blackprint/Blackprint/wiki/Getting-Started-with-the-Editor)
+ * [Sketch Editor](https://github.com/Blackprint/Blackprint/wiki/Getting-Started-with-the-Editor)
  * Interpreter
 ---
 **Creating your custom nodes:**
@@ -10,8 +10,8 @@
  * [Node Interface (IFace)](https://github.com/Blackprint/Blackprint/wiki/Node-Interface-(IFace))
    * [Events](https://github.com/Blackprint/Blackprint/wiki/IFace-Events)
  * [Node Handler (Node)](https://github.com/Blackprint/Blackprint/wiki/Node-Handler-(Node))
-   * JavaScript
-     * Browser
-     * Node.js or Deno
+   * **JavaScript**
+     * Browser with Sketch Editor
+     * [Node.js, Deno, Browser](https://github.com/Blackprint/Blackprint/wiki/JavaScript-Standalone-Node-Interpreter)
    * PHP
    * Python
