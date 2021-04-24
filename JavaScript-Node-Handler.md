@@ -1,4 +1,7 @@
 This documentation is for [interpreter-js](https://github.com/Blackprint).
+> Warning: The interpreter haven't reach it stable version (semantic versioning at v1.0.0)<br>
+> The available API is almost similar with Blackprint.Sketch
+> The documentation here only write the different API
 
 ### Register new node interface type
 An interface is designed for communicate the node handler with the JavaScript's runtime API. Because there're no HTML to be controlled, this would be little different with the browser version.
