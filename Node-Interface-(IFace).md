@@ -1,3 +1,6 @@
+## Node element registration
+[Default node](https://github.com/Blackprint/Blackprint/tree/master/src/Blackprint/nodes) type that was used by example above is distributed along this library. For other node type, we can create our implementation on how that node will control the HTML like [this example](https://github.com/Blackprint/blackprint.github.io/tree/master/src/nodes). So we use it like below:
+
 ### Register new node interface type
 An interface is designed for communicate the node handler with the HTML elements. Blackprint is using ScarletsFrame to help control the element templating system.
 
