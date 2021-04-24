@@ -1,17 +1,17 @@
  * [Home](https://github.com/Blackprint/Blackprint/wiki)
  * [Framework](https://github.com/ScarletsFiction/ScarletsFrame/wiki)
- * Getting Started
-   * [Editor](https://github.com/Blackprint/Blackprint/wiki/Getting-Started-with-the-Editor)
-   * Interpreter
-   * Using on your project
-   * [Prototyping](https://github.com/Blackprint/Blackprint/wiki/Prototyping-or-Contributing)
-     * Exporting
+---
+**Using on your project:**
+ * [Editor](https://github.com/Blackprint/Blackprint/wiki/Getting-Started-with-the-Editor)
+ * Interpreter
+---
+**Creating your custom nodes:**
+ * [Getting Started](https://github.com/Blackprint/Blackprint/wiki/Prototyping-or-Contributing)
  * [Node Interface (IFace)](https://github.com/Blackprint/Blackprint/wiki/Node-Interface-(IFace))
    * [Events](https://github.com/Blackprint/Blackprint/wiki/IFace-Events)
  * [Node Handler (Node)](https://github.com/Blackprint/Blackprint/wiki/Node-Handler-(Node))
    * JavaScript
      * Browser
-     * Node.js
+     * Node.js or Deno
    * PHP
    * Python
-   * C#
