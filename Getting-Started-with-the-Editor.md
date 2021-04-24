@@ -1,5 +1,19 @@
 If something isn't working feel free to open an issue, but don't create an duplicate issue.
 
+### Load Blackprint required files
+There are styles, template, and scripts that need to be loaded.<br>
+Blackprint only giving support on modern browser, because it's designed for the future.
+
+```html
+<!-- Must be loaded first -->
+<script src="https://cdn.jsdelivr.net/npm/blackprint-interpreter@latest/dist/interpreter.js"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/blackprint-sketch@latest/dist/blackprint.min.css">
+<script src="https://cdn.jsdelivr.net/npm/scarletsframe@0.31.0/dist/scarletsframe.es6.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/blackprint-sketch@latest/dist/blackprint.html.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/blackprint-sketch@latest/dist/blackprint.min.js"></script>
+```
+
 ```js
 // Create Blackprint, `sketch` in this documentation will refer to this
 var sketch = new Blackprint.Sketch();
