@@ -6,7 +6,7 @@
  * Interpreter
 ---
 **Creating your custom nodes:**
- * [Getting Started](https://github.com/Blackprint/Blackprint/wiki/Prototyping-or-Contributing)
+ * [Getting Started](https://github.com/Blackprint/Blackprint/wiki/Getting-started-with-creating-custom-node)
  * [Node Interface (IFace)](https://github.com/Blackprint/Blackprint/wiki/Node-Interface-(IFace))
    * [Events](https://github.com/Blackprint/Blackprint/wiki/IFace-Events)
  * [Node Handler (Node)](https://github.com/Blackprint/Blackprint/wiki/Node-Handler-(Node))
