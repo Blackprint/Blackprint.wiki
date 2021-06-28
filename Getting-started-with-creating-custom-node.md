@@ -9,7 +9,7 @@ There are 2 type of registration:
 ---
 
 Below is the flow visualization and description:<br>
-![chrome_gm7MrovI2A](https://user-images.githubusercontent.com/11073373/116014638-6e263100-a660-11eb-975e-21bb6c350edf.png)
+![Diagram](https://user-images.githubusercontent.com/11073373/123588845-96720d80-d812-11eb-87e2-53f19b113a04.png)
 
 Blackprint Interpreter will load JSON and create every Node from it by using the [registered node](https://github.com/Blackprint/Blackprint/wiki/Node-Handler-(Node)) in the interpreter. The created Node will just act like an object for storing data, validating, or do some data processing. The Node will search for it's interface assigned in `iface.interface` that was [registered](https://github.com/Blackprint/Blackprint/wiki/Node-Interface-(IFace)) on the interpreter, if it was undefined the default node interface will be used. The IFace will bind itself with the Node, and both of them can interact from the object reference. Blackprint Interpreter will handle the data flow for every Node, and the custom IFace will handle the data events from both System or Node's data changes.
 
